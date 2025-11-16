@@ -2,6 +2,7 @@
 import Link from "next/link";
 import ThemeChanger from "./DarkSwitch";
 import Image from "next/image"
+import { MailtoLink } from "./MailtoLink";
 
 export const Navbar = () => {
   const navigation: any[] = [];
@@ -20,9 +21,7 @@ export const Navbar = () => {
         <div className="gap-3 nav__item mr-2 lg:flex ml-auto lg:ml-0 lg:order-2">
           <ThemeChanger />
           <div className="hidden mr-3 lg:flex nav__item">
-            <Link href="/" className="px-6 py-2 text-white bg-emerald-600 rounded-md md:ml-5">
-              Get Started
-            </Link>
+            <MailtoLink className="px-6 py-2 text-white bg-emerald-600 rounded-md md:ml-5" email="laurenashleyhorne@gmail.com" subject="Mills Act Consultation" body={`Name:\nPhone Number:\nProperty Address:\n\nTell me a bit about your home and/or project:`} />
           </div>
         </div>
 
